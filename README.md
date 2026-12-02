@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Duy Quang — AI engineer and cloud architect building with Claude" />
+  <img src="assets/terminal.svg" width="100%" alt="agenticloud — AI engineer and cloud architect building with Claude" />
 </p>
 
 <p align="center">

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="Duy Quang — backend engineer building with Claude">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="Duy Quang — AI engineer and cloud architect building with Claude">
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 15px; }
     .dim { fill: #8a8580; }
@@ -34,7 +34,7 @@
       <path d="M62 94 L64.5 105.5 L76 108 L64.5 110.5 L62 122 L59.5 110.5 L48 108 L59.5 105.5 Z" fill="#d97757"/>
     </g>
     <text x="90" y="98" class="mono txt b" font-size="17">Welcome, I'm <tspan class="acc">Duy Quang</tspan></text>
-    <text x="90" y="122" class="mono dim">Backend Engineer · AI Builder · Claude Architect</text>
+    <text x="90" y="122" class="mono dim">AI Engineer · Cloud Architect · Claude Certified</text>
     <text x="90" y="144" class="mono dim">cwd: ~/da-nang/vietnam</text>
   </g>
 
@@ -43,7 +43,7 @@
     <text x="30" y="192" class="mono"><tspan class="acc b">&gt;</tspan><tspan class="txt"> who are you?</tspan></text>
   </g>
   <g class="l l3">
-    <text x="30" y="222" class="mono"><tspan class="acc">⏺</tspan><tspan class="txt"> I build backend systems and teach Claude to work like a teammate:</tspan></text>
+    <text x="30" y="222" class="mono"><tspan class="acc">⏺</tspan><tspan class="txt"> I build AI agents with Claude and the cloud they run on:</tspan></text>
     <text x="50" y="244" class="mono dim">Claude Code plugins · agent skills · MCP servers · multi-agent flows on AWS</text>
   </g>
   <g class="l l4">

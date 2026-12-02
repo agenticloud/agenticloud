@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Duy Quang — backend engineer building with Claude" />
+  <img src="assets/terminal.svg" width="100%" alt="Duy Quang — AI engineer and cloud architect building with Claude" />
 </p>
 
 <p align="center">
@@ -28,6 +28,6 @@
 
 ```text
 ai       ▸ Claude API · Claude Code · MCP · Agent SDK
-backend  ▸ TypeScript · Node.js · NestJS · MongoDB · Redis
+dev      ▸ TypeScript · Node.js
 cloud    ▸ AWS Serverless · Terraform · Docker
 ```

@@ -1,67 +1,92 @@
-<h1 align="center">Hi, I'm Duy Quang 👋</h1>
 <p align="center">
-  Backend Developer · Cloud & AI enthusiast · Đà Nẵng, Việt Nam
+  <img src="assets/terminal.svg" width="100%" alt="Duy Quang — backend engineer building with Claude" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Serverless-Terraform_on_AWS-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
 </p>
 
 ---
 
-### 🧑‍💻 About me
+### `~/.claude/CLAUDE.md`
 
-- 🎓 Da Nang University of Science and Technology
-- ⚙️ Building backend systems with **Node.js, NestJS, TypeScript**
-- ☁️ Working with **AWS** cloud and **Claude** AI architectures
-- 🌱 Currently interested in microservices, distributed systems and AI agents
+```markdown
+# About Duy Quang
 
-### 🏅 Certifications
+- Role:      Backend Engineer → AI Builder, based in Đà Nẵng, Việt Nam
+- Education: Da Nang University of Science and Technology
+- Focus:     Making Claude a reliable teammate for real engineering work
 
-| | Certification | Issuer |
-|---|---|---|
-| <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" /> | **AWS Certified Cloud Practitioner (CLF-C02)** | Amazon Web Services |
-| <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> | **Claude Certified Architect – Foundations** | Anthropic |
+## Conventions
+- Encode team knowledge as skills, not tribal memory
+- Give agents narrow tools, clear briefs and a reviewer
+- Infra is code, deploys have a plan, every change has a rollback
+```
 
-### 🛠️ Tech stack
+### ✻ What I build with Claude
 
-**Languages**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧩 Claude Code plugins</h4>
+      Plugin marketplaces that ship shared conventions, coding standards, skills, agents and hooks, so a whole team uses Claude Code the same way on every project.
+    </td>
+    <td width="50%" valign="top">
+      <h4>📚 Agent skills</h4>
+      Reusable skills for real workflows: scaffolding Terraform on AWS, writing deployment &amp; rollback plans, drafting and publishing technical blog posts.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>🔌 MCP servers</h4>
+      Model Context Protocol servers that connect Claude to internal tools and content, with OAuth sign-in, so agents act on real data instead of copy-paste.
+    </td>
+    <td valign="top">
+      <h4>🤖 Multi-agent orchestration</h4>
+      A coordinator agent that splits work into scoped tasks, hands them to worker agents in isolated worktrees, and gates every result behind an independent review.
+    </td>
+  </tr>
+</table>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Database & Cache**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**AI**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-
-### 🚀 Featured projects
-
-- [**ticket-booking**](https://github.com/duyquang2301/ticket-booking) — Microservices-based concert ticket booking system (NestJS, MongoDB, Redis)
-- [**Hospital-Management-System_Backend-API**](https://github.com/duyquang2301/Hospital-Management-System_Backend-API) — Backend API for hospital management
-- [**E_Commerce_Backend**](https://github.com/duyquang2301/E_Commerce_Backend) — E-commerce backend service
-- [**Nestjs**](https://github.com/duyquang2301/Nestjs) — RESTful API with NestJS, JWT authentication, Prisma, Pactum
-
-### 📊 GitHub stats
+### ☁️ Cloud Architecture: serverless on AWS, 100% Terraform
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=duyquang2301&show_icons=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duyquang2301&layout=compact&hide_border=true" />
+  <img src="assets/architecture.svg" width="100%" alt="Serverless AWS architecture built with Terraform" />
 </p>
+
+I designed and built this stack end to end, from the first `terraform init` to production:
+
+- **Serverless, pay-per-use**: CloudFront in front of S3 for the site and media, `/api/*` routed to Lambda through Origin Access Control. No servers to patch, near-zero cost when idle.
+- **Secure by default**: WAF at the edge, Auth0 sign-in with JWT verified in Lambda, least-privilege IAM per function, and secrets kept in SSM SecureString.
+- **Event-driven rebuilds**: content changes go to DynamoDB, an SQS event wakes a dispatcher Lambda, and a CodeBuild CI runner rebuilds and redeploys the frontend.
+- **Infrastructure as code**: `bootstrap` + `env/{dev,prod}` + reusable modules, per-environment S3 state with native locking, tfvars synced through SSM, and `tflint` + `checkov` gates before every plan.
+
+### 🏗️ Stack
+
+```text
+ai        ▸ Claude API · Claude Code · Agent SDK · MCP · Skills · Hooks
+backend   ▸ TypeScript · Node.js · NestJS · Express · Prisma · Java · PHP
+data      ▸ MongoDB · Redis · MySQL · PostgreSQL
+cloud     ▸ AWS (Lambda · S3 · CloudFront · WAF · DynamoDB · SQS · CodeBuild · SSM · IAM) · Docker
+iac       ▸ Terraform · tflint · checkov · Auth0 provider
+```
+
+### 🚀 Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [ticket-booking](https://github.com/duyquang2301/ticket-booking) | Microservices concert ticket booking system | NestJS · MongoDB · Redis |
+| [Hospital-Management-System](https://github.com/duyquang2301/Hospital-Management-System_Backend-API) | Backend API for hospital management | Node.js · TypeScript |
+| [E_Commerce_Backend](https://github.com/duyquang2301/E_Commerce_Backend) | E-commerce backend service | Node.js |
+| [Nestjs](https://github.com/duyquang2301/Nestjs) | REST API with JWT auth and e2e tests | NestJS · Prisma · Pactum |
+
+### 📊 Activity
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=duyquang2301&show_icons=true&hide_border=true&bg_color=1f1e1d&title_color=d97757&icon_color=d97757&text_color=e8e4dc" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duyquang2301&layout=compact&hide_border=true&bg_color=1f1e1d&title_color=d97757&text_color=e8e4dc" />
+</p>
+
+<p align="center"><sub>✻ <i>Thinking… then shipping.</i></sub></p>

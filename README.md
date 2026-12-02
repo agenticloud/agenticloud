@@ -3,10 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
+  <a href="https://www.credly.com/badges/c0c112ec-c647-42c9-8c9a-d9ddfff4c3b7" title="Verify on Credly"><img src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white" /></a>
+  <a href="https://www.credly.com/badges/63885383-2b81-4202-8d68-08cefe5e9727" title="Verify on Credly"><img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" /></a>
   <img src="https://img.shields.io/badge/Serverless-Terraform_on_AWS-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
 </p>
+
+<p align="center"><sub>🔎 Verify on Credly: <a href="https://www.credly.com/badges/c0c112ec-c647-42c9-8c9a-d9ddfff4c3b7">Claude Certified Architect – Foundations</a> · <a href="https://www.credly.com/badges/63885383-2b81-4202-8d68-08cefe5e9727">AWS Certified Cloud Practitioner</a></sub></p>
 
 ---
 
